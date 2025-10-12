@@ -7,7 +7,7 @@ export default function ExpenseItem({ expense, onDelete }) {
         <span className="text-gray-500 text-sm">{expense.date}</span>
         <button
           onClick={() => onDelete(expense.id)}
-          className="px-2 py-0.5 rounded-md bg-red-500 text-white text-xs hover:bg-red-600 transition mt-1"
+          className="px-2 py-0.5 rounded-md bg-gray-400 text-white text-xs hover:bg-gray-500 transition mt-1"
         >
           Delete
         </button>
